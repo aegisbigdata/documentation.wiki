@@ -22,7 +22,15 @@
 
 ## Via the Metadata Service (recommended)
 
-
+* Use the RESTful-API as documented in the API specifications
 
 ## Via the Triplestore (for experts only)
+
+* Use the frontend: http://aegis-store.fokus.fraunhofer.de/
+* API endpoints:
+  * Graph Store Protocol: http://aegis-store.fokus.fraunhofer.de/ds/data 
+  * Graph Store Protocol (Read): http://aegis-store.fokus.fraunhofer.de/ds/get 
+  * SPARQL Query: http://aegis-store.fokus.fraunhofer.de/ds/query 
+  * SPARQL Update: http://aegis-store.fokus.fraunhofer.de/ds/update 
+
 
