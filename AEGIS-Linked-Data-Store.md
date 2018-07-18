@@ -6,7 +6,7 @@
 
 # Deployment
 
-* Currently on-premise deployment is not available, but will be in the future
+* Currently on-premise deployment is not available, but will be soon
 
 # API (Metadata Service)
 
