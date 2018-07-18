@@ -23,6 +23,7 @@
 ## Via the Metadata Service (recommended)
 
 * Use the RESTful-API as documented in the API specifications
+* E.g. http://aegis-metadata.fokus.fraunhofer.de/api/datasets/austria
 
 ## Via the Triplestore (for experts only)
 
