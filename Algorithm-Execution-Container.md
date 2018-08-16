@@ -13,14 +13,15 @@ Once downloaded, one should import the .JSON file to an empty Zeppelin notebook 
 Once this is done, a new "AEGIS" notebook is created in your project's folder.
 
 ## STEP 2 - Open the notebook
-Open the notebook by clicking at the new "AEGIS" notebook that has appeared in your Notebook's folder in the AEGIS platform
+Open the notebook by clicking at the new "AEGIS" notebook that has appeared in your Notebook's folder in the AEGIS platform.
 
 ## STEP 3 - Select the spark interpret
 By clicking the Settings icon (gear) in the top right of the notebook, you are able to drag the spark interpreter as the first to be triggered.
+![](https://github.com/aegisbigdata/documentation/blob/master/tutorials/algorithm-execution-container-screenshots/Fig.2.png)
 
 ## STEP 4 - Initialise the NoteBook (only once)
 For the initialisation of the notebook, run the paragraph called "Algorithm Initialisation"
-
+![](https://github.com/aegisbigdata/documentation/blob/master/tutorials/algorithm-execution-container-screenshots/Fig.3.png)
 
 # API
 No API is available, since the Algorithm Execution Container is a Zeppelin notebook.
