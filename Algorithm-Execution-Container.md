@@ -6,7 +6,9 @@ The Algorithm Execution Container is implemented with python as a Zeppelin noteb
 
 If the Algorithm Execution Container Zeppelin notebook does not already exist in a specific project, one should first [download](https://github.com/aegisbigdata/AlgorithmContainer) it in its JSON description. 
 
-Once downloaded, one should import the .JSON file to an empty Zeppelin notebook (by selecting the "Import Note" option). Once this is done, a new "AEGIS" notebook is created in your project's folder
+Once downloaded, one should import the .JSON file to an empty Zeppelin notebook (by selecting the "Import Note" option). 
+
+Once this is done, a new "AEGIS" notebook is created in your project's folder.
 
 ## STEP 2 - Open the notebook
 Open the notebook by clicking at the new "AEGIS" notebook that has appeared in your Notebook's folder in the AEGIS platform
