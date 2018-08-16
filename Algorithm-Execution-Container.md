@@ -8,6 +8,8 @@ If the Algorithm Execution Container Zeppelin notebook does not already exist in
 
 Once downloaded, one should import the .JSON file to an empty Zeppelin notebook (by selecting the "Import Note" option). 
 
+![](https://github.com/aegisbigdata/documentation/blob/master/tutorials/algorithm-execution-container-screenshots/Fig.1.png)
+
 Once this is done, a new "AEGIS" notebook is created in your project's folder.
 
 ## STEP 2 - Open the notebook
