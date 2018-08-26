@@ -59,4 +59,4 @@ By opening a specific log file, you can get a detailed explanation of the action
 ![Logs Dashboard](https://github.com/aegisbigdata/documentation/blob/master/tutorials/cleansing_tool_screenshots/cleaner11.PNG)
 
 # API
-Several API endpoints are exposed from the tool. Those endpoints will be documented in Swagger.
+Several API endpoints are exposed from the tool. Those endpoints are documented using Swagger and can be found [here](https://github.com/aegisbigdata/documentation/blob/master/api/cleaner.yml).
