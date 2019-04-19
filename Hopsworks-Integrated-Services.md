@@ -12,6 +12,19 @@ There are two ways of using karamel:
 
 Note: Use karamel v0.5 together with aegis/hopsworks v0.9 in order to deploy the latest version of the platform. 
 
+## Hopsworks VM with Vagrant(Virtualbox)
+1. Software required on the machine where the vm will be created.
+* chef-dk, version >0.5+
+* git
+* vagrant
+* vagrant omnibus plugin
+* virtualbox
+2. [Cluster definition](https://github.com/aegisbigdata/karamel-chef/blob/aegis/cluster-defns/1.aegis.yml)
+3. [Vagrant file](https://github.com/aegisbigdata/karamel-chef/blob/aegis/vagrantfiles/Vagrantfile.ubuntu.1)
+4. Clone [karamel-chef](https://github.com/aegisbigdata/karamel-chef) where both the above cluster definition and vagrant file are located and execute the [run.sh](https://github.com/aegisbigdata/karamel-chef/blob/aegis/run.sh) script
+`./run.sh ubuntu 1 aegis`
+Note: For more information look [here](https://hopsworks.readthedocs.io/en/0.9/installation_guide/platforms/vagrant.html?highlight=deploy%20vm)
+
 # REST API
 
 The REST API documentation for the core components of Hopsworks can be found in [Swagger](https://bbc6.sics.se:8181/aegis/swagger-ui/)
