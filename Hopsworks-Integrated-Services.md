@@ -6,10 +6,11 @@ The AEGIS platform Testbed is accessible from [AEGIS](https://bbc6.sics.se:8181/
 
 ## Karamel
 When installing the Hopsworks services, the [karamel](http://www.karamel.io/) tool, developed in-house is used.
-The latest version of karamel - 0.5 is to be used with the Aegis/Hopsworks 0.9 version.
 There are two ways of using karamel:
 1. Use karamel binaries you can get [here](http://www.karamel.io/?q=content/install-karamel-linux) together with a cluster definition file to deploy Hopsworks on a bare metal machine or a cloud instance (gce, aws)
 2. Use the run.sh script within [karamel-chef](https://github.com/aegisbigdata/karamel-chef) together with a cluster definition file and a vagrant file in order to deploy Hopsworks within a vm.
+
+Note: Use karamel v0.5 together with aegis/hopsworks v0.9 in order to deploy the latest version of the platform. 
 
 # REST API
 
