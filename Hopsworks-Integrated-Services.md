@@ -21,8 +21,7 @@ Note: Use karamel v0.5 together with aegis/hopsworks v0.9 in order to deploy the
 * virtualbox
 2. [Cluster definition](https://github.com/aegisbigdata/karamel-chef/blob/aegis/cluster-defns/1.aegis.yml)
 3. [Vagrant file](https://github.com/aegisbigdata/karamel-chef/blob/aegis/vagrantfiles/Vagrantfile.ubuntu.1)
-4. Clone [karamel-chef](https://github.com/aegisbigdata/karamel-chef) where both the above cluster definition and vagrant file are located and execute the [run.sh](https://github.com/aegisbigdata/karamel-chef/blob/aegis/run.sh) script
-`./run.sh ubuntu 1 aegis`
+4. Clone [karamel-chef](https://github.com/aegisbigdata/karamel-chef) where both the above cluster definition and vagrant file are located and execute the [run.sh](https://github.com/aegisbigdata/karamel-chef/blob/aegis/run.sh) script: `./run.sh ubuntu 1 aegis`
 Note: For more information look [here](https://hopsworks.readthedocs.io/en/0.9/installation_guide/platforms/vagrant.html?highlight=deploy%20vm)
 
 # REST API
