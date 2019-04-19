@@ -4,7 +4,7 @@ The AEGIS platform is built upon Hopsworks Integrated services. For deployment a
 
 The AEGIS platform Testbed is accessible from [AEGIS](https://bbc6.sics.se:8181/aegis)
 
-##Karamel
+## Karamel
 When installing the Hopsworks services, the [karamel](http://www.karamel.io/) tool, developed in-house is used.
 The latest version of karamel - 0.5 is to be used with the Aegis/Hopsworks 0.9 version.
 There are two ways of using karamel:
