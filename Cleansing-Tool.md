@@ -12,7 +12,7 @@ To set up the cleansing tool, docker and docker-compose should be installed. The
 
 After environmental variable setup is complete, run `docker-compose -f docker-compose-prod.yml up --build -d`. This will take a couple of minutes. After that visit **http://{IP}:{PORT}** and you will see the following landing page:
 
-![Main Page](https://github.com/aegisbigdata/documentation/blob/master/tutorials/cleansing_tool_screenshots/1 - Landing Page.PNG)
+![Main Page](https://github.com/aegisbigdata/documentation/blob/master/tutorials/cleansing_tool_screenshots/1_Landing_Page.PNG)
 
 # Usage
 ## Step 1 (Login)
