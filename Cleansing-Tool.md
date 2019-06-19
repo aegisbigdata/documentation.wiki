@@ -1,16 +1,26 @@
 # Deployment
 
-To set up the cleansing tool, docker and docker-compose should be installed. Then, clone the corresponding repository, cd into it and run `docker-compose up`. After set up is complete, the application will be accessible in **http://IP:5000/cleaner/web**
+To set up the cleansing tool, docker and docker-compose should be installed. Then, clone the [corresponding repository](https://github.com/aegisbigdata/cleaner) and cd into it. There you will notice a `.env` file which holds the environmental variables that will are needed during the container startup. Those variables are:
+- MONGO_INITDB_ROOT_USERNAME: The username to access the MongoDB instance (MongoDB is used to store the rules configuration). Set it to value of your choice, or leave the default one.
+- MONGO_INITDB_ROOT_PASSWORD: The password of the MongoDB instance.
+- MONGO_PORT: The port at which MongoDB will be running on the host machine.
+- SECRET_KEY: A secret to be used for securing Flask sessions. Set it to a long alphanumeric value.
+- JWT_SECRET_KEY: A secret which is used to sign the JWT created by the application. Set it to a long alphanumeric value.
+- FLASK_ENV: The environment under which Flask application will be running. Possible values are **dev**, **test** and **prod**. The latter is recommended.
+- APP_PORT: The port under which the application will be running on the host machine.
+- MONGO_URI: The full MongoDB URI which the application will use to connect to the MongoDB instance.
 
-![Main Page](https://github.com/aegisbigdata/documentation/blob/master/tutorials/cleansing_tool_screenshots/cleaner1.PNG)
+After environmental variable setup is complete, run `docker-compose -f docker-compose-prod.yml up --build -d`. This will take a couple of minutes. After that visit **http://{IP}:{PORT}** and you will see the following landing page:
+
+![Main Page](https://github.com/aegisbigdata/documentation/blob/master/tutorials/cleansing_tool_screenshots/1 - Landing Page.PNG)
 
 # Usage
 ## Step 1 (Login)
 In order to use the features of the cleansing tool, one must login first.
 
-![Login](https://github.com/aegisbigdata/documentation/blob/master/tutorials/cleansing_tool_screenshots/cleaner2.PNG)
+![Login](https://github.com/aegisbigdata/documentation/blob/master/tutorials/cleansing_tool_screenshots/2 - Login.PNG)
 
-The default username/password is aegis/aegis
+The default username/password is admin/adminadmin123
 
 ## Step 2 (Dataset Declaration)
 Before starting setting up cleaning rules, the datasets of interest and their variables should be registered first. The tool assumes the following hierarchy. First, we define the providers. A provider or data owner is the name of the company/organization/individual who posses the data. Each provider has a set of datasets and each dataset a set of variables. Note that it is not necessary to register all of the datasets/variables, but only the ones that you are interested to clean.
