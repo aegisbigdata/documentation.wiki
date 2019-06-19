@@ -18,7 +18,7 @@ After environmental variable setup is complete, run `docker-compose -f docker-co
 ## Step 1 (Login)
 In order to use the features of the cleansing tool, one must login first.
 
-![Login](https://github.com/aegisbigdata/documentation/blob/master/tutorials/cleansing_tool_screenshots/2 - Login.PNG)
+![Login](https://github.com/aegisbigdata/documentation/blob/master/tutorials/cleansing_tool_screenshots/2_Login.PNG)
 
 The default username/password is admin/adminadmin123
 
