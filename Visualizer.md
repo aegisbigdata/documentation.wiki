@@ -1,35 +1,23 @@
 # Deployment
-
 Visualizer is implemented with python as a Jupyter notebook. Here, we describe how the tool can be utilized from the AEGIS platform.
 
-## STEP 1(Optional) - Install the notebook
-
-If the Jupyter notebook does not already exist in a specific project, one should first [download](https://www.github.com/aegisbigdata/visualizer) it. Then, upload the Visualizer.ipynb file into Jupyter from the corresponding menu, as seen in figure below
+## STEP 1 - Installation
+The latest version of Visualizer is available by default in every newly created project. Older projects might not have the latest version. In this case, one should first [download](https://www.github.com/aegisbigdata/visualizer) it. Then, upload the Visualizer.ipynb file into Jupyter from the corresponding menu, as seen in figure below
 
 ![Upload Notebook](https://github.com/aegisbigdata/documentation/blob/master/tutorials/visualizer_screenshots/9.PNG)
 
 ## STEP 2 - Open the notebook
-
-Once the notebook is present, click on it to open. You will see the following:
+The notebook can be opened by selecting the **AEGIS Tools** section and then click on the **Visualizer** tile. Once it has been loaded, you will see the following:
 
 ![Visualizer Initial State](https://github.com/aegisbigdata/documentation/blob/master/tutorials/visualizer_screenshots/1.PNG)
 
 This is the initial state. All code cells are hidden by using the [hide code plugin](https://github.com/kirbs-/hide_code) and also all output has been cleared.
 
 ## STEP 3 - Initialize the notebook
-
-Disable code hidding in the first cell by unchecking "Hide Code" box. When the code unfolds, you will see something like this:
-
-![First Cell Code](https://github.com/aegisbigdata/documentation/blob/master/tutorials/visualizer_screenshots/0.PNG)
-
-Then, you should edit the variables **project_user** and **project_name** accordingly. **project_name** is the name of the project currently working with. For the **project_user** variable the rule is a little bit more complex. Username is a string that consists of a total of 8 characters and involves the user's first part of the email (before the @). If this part contains more than 8 characters, the first 8 are used and the rest are truncated. On the contrary, if it less than 8 characters, we fill any remaining empty positions with zeros. Finally, any dot (.) characters are being replaced by underscores (_).
-For instance, a user with email testuser@domain.com would have a username "testuser". One with email test.user@domain.com would have a username "test_use" and finally, one with email user@domain.com would have "user0000".
-
-After editing those two variables, hide again the code in the first cell, make sure the cell is selected and either click on the "Run" button from the top Jupyter menu, or press ctrl+enter.
+In order to initialize the notebook, make sure the first cell is selected by clicking on it and either click on the "Run" button from the top Jupyter menu, or press `ctrl + enter`.
 
 ## STEP 4 - Working with the visualizer
-
-Now that everyhting is set, the first widget that appears is something like a file picker, where a user can navigate between the files stored in the current project and open a desired one. Note that currently only CSV files are supported.
+Now that everything is set, the first widget that appears is something like a file picker, where a user can navigate between the files stored in the current project and open a desired one. Note that currently only CSV files are supported.
 
 ![File Picker](https://github.com/aegisbigdata/documentation/blob/master/tutorials/visualizer_screenshots/2.PNG)
 
@@ -45,11 +33,9 @@ For every visualization type, a widget with various options depending on the typ
 
 ![Parameters](https://github.com/aegisbigdata/documentation/blob/master/tutorials/visualizer_screenshots/5.PNG)
 
-![Parameters Filled](https://github.com/aegisbigdata/documentation/blob/master/tutorials/visualizer_screenshots/6.PNG)
-
 Pay attention to the parameter called **Position**. This actually refers to the position on the dashboard that we would like to place the chart to. If you notice in the previous picture, there are five empty cells in the end of the notebook. Those act as placeholders for the dashboard. Currently only up to five different charts at the same time are supported, but this can be easily extended. The dashboard can contain several charts from the same dataset or even from different ones. When a new dataset is openned, previous charts are not deleted.
 
-A sample chart that appers after filling the necessary options can be seen below.
+A sample chart that appears after filling the necessary options can be seen below.
 
 ![Sample Scatter Plot](https://github.com/aegisbigdata/documentation/blob/master/tutorials/visualizer_screenshots/7.PNG)
 
@@ -59,9 +45,5 @@ When you have completed your work with the visualizer, it is highly recommended 
 
 ![Clear Output](https://github.com/aegisbigdata/documentation/blob/master/tutorials/visualizer_screenshots/8.PNG)
 
-# Important Notes
-All the instructions above refer to the Visualizer as a standalone notebook. In future work step 1 will be dropped, since the notebook would we automatically available in every newly created project. Furthermore, when the integration with the other two notebooks takes place(Query Builder, Algorithm Execution Container), step 3 will also be dropped, and the file reading part from step 4 will be utilized from the Query Builder.
-
 # API
-
-No API is available at the moment, since visualizer is actually a Jupyter notebook.
+No API is available, since visualizer is actually a Jupyter notebook.
