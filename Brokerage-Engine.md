@@ -149,7 +149,7 @@ Along with the network, a REST API server is installed, allowing to interact wit
 
 1. Create new user - Creates a user with user id (uid in the code snippet below) john.doe@example.com , having an initial balance of 1000 tokens:
 
-```curl -XPOST https://localhost:3000/api/User -H 'Accept: application/json' -d '{ "$class": "eu.aegis.User", "uid": "john.doe@example.com", "balance": "1000.0" }'```
+        curl -XPOST https://localhost:3000/api/User -H 'Accept: application/json' -d '{ "$class": "eu.aegis.User", "uid": "john.doe@example.com", "balance": "1000.0" }'
 
 2. Get all users
 
@@ -161,41 +161,50 @@ Along with the network, a REST API server is installed, allowing to interact wit
 
 4. Load tokens to a userʼs account - To load 200 tokens to (user with uid) john.doe@example.com :
 
-        CURL -XGET https://localhost:3000/api/LoadBalance -H 'Accept: application/json' -d '{ "user": "resource:eu.aegis.User#john.doe@example.com", "amount": 200 }'
+        curl -XGET https://localhost:3000/api/LoadBalance -H 'Accept: application/json' -d '{ "user": "resource:eu.aegis.User#john.doe@example.com", "amount": 200 }'
 
-4.
-Asset Management
-•	Create a new asset To create an asset, you need to provide an asset id (aid below), its type (can be any of: Dataset , Microservice , Algorithm , Analysis , Visualization , Other ), the cost of the asset, its status (can be Free , Paid , Subscription or Private - i.e. not for sale) and its owner (the uid of the user that owns the dataset).
-curl -XPOST https://localhost:3000/api/AEGISAsset -H 'Accept: application/json' -d '{ "$class": "eu.aegis.AEGISAsset", "aid": "1", "assetType": "Dataset", "cost": 100, "status": "Paid", "owner": "marios@suite5.eu" }'
+### Asset Management
+1. Create a new asset To create an asset, you need to provide an asset id (aid below), its type (can be any of: Dataset , Microservice , Algorithm , Analysis , Visualization , Other ), the cost of the asset, its status (can be Free , Paid , Subscription or Private - i.e. not for sale) and its owner (the uid of the user that owns the dataset).
 
-•	Get all assets
-curl -XGET https://localhost:3000/api/AEGISAsset
+        curl -XPOST https://localhost:3000/api/AEGISAsset -H 'Accept: application/json' -d '{ "$class": "eu.aegis.AEGISAsset", "aid": "1", "assetType": "Dataset", "cost": 100, "status": "Paid", "owner": "marios@suite5.eu" }'
 
-•	Get details on a specific asset - As with user, we use the aid as a parameter
-curl -XGET https://localhost:3000/api/AEGISAsset/1
+2. Get all assets
 
-•	Change the status of an asset - To change the status of asset with aid=1 to Private , use:
-curl -XPOST https://localhost:3000/api/ChangeAssetStatus -H 'Accept: application/json' -d '{
+        curl -XGET https://localhost:3000/api/AEGISAsset
+
+3. Get details on a specific asset - As with user, we use the aid as a parameter
+
+        curl -XGET https://localhost:3000/api/AEGISAsset/1
+
+4. Change the status of an asset - To change the status of asset with aid=1 to Private , use:
+
+        curl -XPOST https://localhost:3000/api/ChangeAssetStatus -H 'Accept: application/json' -d '{
 "relatedAsset": "eu.aegis.AEGISAsset#1", "newStatus": "Private" }'
 
-•	Change the cost of an asset - To change the status of asset with aid=1 to Private , use:
-curl -XPOST https://localhost:3000/api/ChangeAssetCost -H 'Accept: application/json' d '{"relatedAsset": "eu.aegis.AEGISAsset#1", "newCost": "200" }'
+5. Change the cost of an asset - To change the status of asset with aid=1 to Private , use:
 
-Building Contracts
-•	Create a new (draft) contract - To create a contract, you need to provide a transaction id (tid), the desired exclusivity (can be None , Subscription or Lifetime ), the amount (to be) paid, the status of the contract (always use Draft at this stage), a text containing the terms of the contract (optional), the buyer and the seller (using their uid s) and the asset to be sold (use its aid ).
+        curl -XPOST https://localhost:3000/api/ChangeAssetCost -H 'Accept: application/json' d '{"relatedAsset": "eu.aegis.AEGISAsset#1", "newCost": "200" }'
+
+###Building Contracts
+1. Create a new (draft) contract - To create a contract, you need to provide a transaction id (tid), the desired exclusivity (can be None , Subscription or Lifetime ), the amount (to be) paid, the status of the contract (always use Draft at this stage), a text containing the terms of the contract (optional), the buyer and the seller (using their uid s) and the asset to be sold (use its aid ).
 curl -XPOST https://localhost:3000/api/Contract -H 'Accept: application/json' -d '{ "$class": "eu.aegis.Contract", "tid": "123", "exclusivity": "None", "amountPaid": "100.0", "status": "Draft", "text": "string", "seller": "marios@suite5.eu", "buyer": "john.doe@example.com", "relatedAsset": "eu.aegis.AEGISAsset#1" }'
 
-•	Get all contracts
+2. Get all contracts
 curl -XGET https://localhost:3000/api/Contract
 
-•	Get all contracts involving assets bought/sold by someone - To get all contracts with a specific buyer/seller we need to filter the contracts. This is done by appending a (url encoded) filter in the url. For example, to get all contracts involving john.doe@example.com as a buyer, the filter should be:
-{"where": {"buyer": {"eq":"resource:eu.aegis.User#john.doe@example.com"}}}
+3. Get all contracts involving assets bought/sold by someone - To get all contracts with a specific buyer/seller we need to filter the contracts. This is done by appending a (url encoded) filter in the url. For example, to get all contracts involving john.doe@example.com as a buyer, the filter should be:
+
+>         {"where": {"buyer": {"eq":"resource:eu.aegis.User#john.doe@example.com"}}}
+
 As a seller:
-{"where": {"seller": {"eq":"resource:eu.aegis.User#john.doe@example.com"}}}
-curl -XGET https://localhost:3000/api/Contract?filter={...}
+
+        > {"where": {"seller": {"eq":"resource:eu.aegis.User#john.doe@example.com"}}}
+
+        curl -XGET https://localhost:3000/api/Contract?filter={...}
 The url encoded example of contracts with assets bought by john.doe@example.com is
 curl -XGET https://localhost:3000/api/Contract?filter=%7B%22where%22%3A%20%7B%22buyer% 22%3A%20%7B%22eq%22%3A%22resource%3Aeu.aegis.User%23john.doe%40example.com%22%7D%7D%7D
 
-•	Validate a contract - To validate (switch it from Draft it Active):
-curl -XPOST https://localhost:3000/api/ValidateContract -H 'Accept: application/json' -d '{ "contract": "eu.aegis.Contract#123" }'
+4. Validate a contract - To validate (switch it from Draft it Active):
+
+        curl -XPOST https://localhost:3000/api/ValidateContract -H 'Accept: application/json' -d '{ "contract": "eu.aegis.Contract#123" }'
 where 123 is the tid (as set in the draft contract creation).
