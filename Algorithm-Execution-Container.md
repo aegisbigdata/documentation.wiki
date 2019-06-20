@@ -1,4 +1,4 @@
-# Deployment
+# Jupyter version Deployment
 
 The Algorithm Execution Container is implemented with Python 3.6 as a Jupyter notebook. Here, we describe how the tool can be utilized from the AEGIS platform.
 
@@ -23,13 +23,13 @@ No API is available, since the Algorithm Execution Container is a Zeppelin noteb
 
 
 
-
-
 ***
-Deprecated Zeppelin version
-# Deployment
 
-The Algorithm Execution Container is implemented with python as a Zeppelin notebook. Here, we describe how the tool can be utilized from the AEGIS platform.
+
+
+# Deprecated Zeppelin version Deployment
+
+The Algorithm Execution Container is implemented with Python 2.7 as a Zeppelin notebook. Here, we describe how the tool can be utilized from the AEGIS platform.
 
 ## STEP 1 - Install the notebook
 
