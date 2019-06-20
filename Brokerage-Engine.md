@@ -55,7 +55,8 @@ Along with the network, a REST API server is installed, allowing to interact wit
         curl -XPOST https://localhost:3000/api/Contract -H 'Accept: application/json' -d '{ "$class": "eu.aegis.Contract", "tid": "123", "exclusivity": "None", "amountPaid": "100.0", "status": "Draft", "text": "string", "seller": "marios@suite5.eu", "buyer": "john.doe@example.com", "relatedAsset": "eu.aegis.AEGISAsset#1" }'
 
 2. Get all contracts
-curl -XGET https://localhost:3000/api/Contract
+
+        curl -XGET https://localhost:3000/api/Contract
 
 3. Get all contracts involving assets bought/sold by someone - To get all contracts with a specific buyer/seller we need to filter the contracts. This is done by appending a (url encoded) filter in the url. For example, to get all contracts involving john.doe@example.com as a buyer, the filter should be:
 
