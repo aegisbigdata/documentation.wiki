@@ -149,13 +149,15 @@ Along with the network, a REST API server is installed, allowing to interact wit
 
 1. Create new user - Creates a user with user id (uid in the code snippet below) john.doe@example.com , having an initial balance of 1000 tokens:
 
-`curl -XPOST https://localhost:3000/api/User -H 'Accept: application/json' -d '{ "$class": "eu.aegis.User", "uid": "john.doe@example.com", "balance": "1000.0" }'`
+```curl -XPOST https://localhost:3000/api/User -H 'Accept: application/json' -d '{ "$class": "eu.aegis.User", "uid": "john.doe@example.com", "balance": "1000.0" }'```
 
-•	Get all users
-curl -XGET https://localhost:3000/api/User
+2. Get all users
 
-•	Get specific userʼs details - To get a specific userʼs information, add the uid at the end of the url. i.e.:
-curl -XGET https://localhost:3000/api/User/john.doe@example.com
+   curl -XGET https://localhost:3000/api/User
+
+3. Get specific userʼs details - To get a specific userʼs information, add the uid at the end of the url. i.e.:
+
+   curl -XGET https://localhost:3000/api/User/john.doe@example.com
 
 •	Load tokens to a userʼs account - To load 200 tokens to (user with uid) john.doe@example.com :
 curl -XGET https://localhost:3000/api/LoadBalance -H 'Accept: application/json' -d '{ "user": "resource:eu.aegis.User#john.doe@example.com", "amount": 200 }'
