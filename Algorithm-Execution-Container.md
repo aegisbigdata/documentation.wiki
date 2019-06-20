@@ -6,17 +6,18 @@ The Algorithm Execution Container is implemented with Python 3.6 as a Jupyter no
 
 > Note that in the final AEGIS version the Algorithm Execution Container is by default loaded in every new project. So step #1 is optional in case a user chooses not to fire up the existing notebook.
 
-If the Algorithm Execution Container notebook does not already exist in a specific project , one should first [download](https://github.com/aegisbigdata/AlgorithmContainer) it in its JSON description. 
+If the Algorithm Execution Container notebook does not already exist in a specific project , one should first get the Algorithm Execution Container-Jupyter Version.ipynb file [download](https://github.com/aegisbigdata/AlgorithmContainer). 
 
-Once downloaded, one should import the .PYJSON file to an empty Jupyter notebook (by selecting the "Import Note" option). 
+Once downloaded, one should upload file to an empty Jupyter notebook. 
 
-![](https://github.com/aegisbigdata/documentation/blob/master/tutorials/algorithm-execution-container-screenshots/Fig.1.png)
+![](https://github.com/aegisbigdata/documentation/blob/master/tutorials/algorithm-execution-container-screenshots/Fig.Jup1.png)
 
 Once this is done, a new "AEGIS" notebook is created in your project's folder.
 
 ## STEP 2 - Open and initialize the notebook
 Open the downloaded 'AEC notebook'. Select and run the first paragraph of the notebook. An initialisation button (labelled 'Initialise') should appear as an output of the paragraph's execution.
 Press the initialisation button and wait for the following paragraphs to run. You can monitor the kernel state shown in the upper right part of the notebook to know when the execution is finished.
+![](https://github.com/aegisbigdata/documentation/blob/master/tutorials/algorithm-execution-container-screenshots/Fig.Jup2.png)
 Once all paragraphs have finished running, you should see the main AEC UI, which includes four tabs.
 
 #Usage
