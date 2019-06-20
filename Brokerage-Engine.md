@@ -153,15 +153,17 @@ Along with the network, a REST API server is installed, allowing to interact wit
 
 2. Get all users
 
-   curl -XGET https://localhost:3000/api/User
+        curl -XGET https://localhost:3000/api/User
 
 3. Get specific userʼs details - To get a specific userʼs information, add the uid at the end of the url. i.e.:
 
-   curl -XGET https://localhost:3000/api/User/john.doe@example.com
+        curl -XGET https://localhost:3000/api/User/john.doe@example.com
 
-•	Load tokens to a userʼs account - To load 200 tokens to (user with uid) john.doe@example.com :
-curl -XGET https://localhost:3000/api/LoadBalance -H 'Accept: application/json' -d '{ "user": "resource:eu.aegis.User#john.doe@example.com", "amount": 200 }'
+4. Load tokens to a userʼs account - To load 200 tokens to (user with uid) john.doe@example.com :
 
+        CURL -XGET https://localhost:3000/api/LoadBalance -H 'Accept: application/json' -d '{ "user": "resource:eu.aegis.User#john.doe@example.com", "amount": 200 }'
+
+4.
 Asset Management
 •	Create a new asset To create an asset, you need to provide an asset id (aid below), its type (can be any of: Dataset , Microservice , Algorithm , Analysis , Visualization , Other ), the cost of the asset, its status (can be Free , Paid , Subscription or Private - i.e. not for sale) and its owner (the uid of the user that owns the dataset).
 curl -XPOST https://localhost:3000/api/AEGISAsset -H 'Accept: application/json' -d '{ "$class": "eu.aegis.AEGISAsset", "aid": "1", "assetType": "Dataset", "cost": 100, "status": "Paid", "owner": "marios@suite5.eu" }'
