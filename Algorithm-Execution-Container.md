@@ -2,7 +2,8 @@
 
 The Algorithm Execution Container is implemented with Python 3.6 as a Jupyter notebook. Here, we describe how the tool can be utilized from the AEGIS platform.
 
-## STEP 1 - Install the notebook (optional)
+## Deployment - Initialisation
+### STEP 1 - Install the notebook (optional)
 
 > Note that in the final AEGIS version the Algorithm Execution Container is by default loaded in every new project. So step #1 is optional in case a user chooses not to fire up the existing notebook.
 
@@ -14,13 +15,13 @@ Once downloaded, one should upload file to an empty Jupyter notebook.
 
 Once this is done, a new "AEGIS" notebook is created in your project's folder.
 
-## STEP 2 - Open and initialize the notebook
+### STEP 2 - Open and initialize the notebook
 Open the downloaded 'AEC notebook'. Select and run the first paragraph of the notebook. An initialisation button (labelled 'Initialise') should appear as an output of the paragraph's execution.
 Press the initialisation button and wait for the following paragraphs to run. You can monitor the kernel state shown in the upper right part of the notebook to know when the execution is finished.
 ![](https://github.com/aegisbigdata/documentation/blob/master/tutorials/algorithm-execution-container-screenshots/Fig.Jup2.png)
 Once all paragraphs have finished running, you should see the main AEC UI, which includes four tabs.
 
-#Usage
+## Usage
 
 Upon launch of the corresponding Algorithm Execution Container (hereinafter container), the user has to initialised it through a dedicated button. The initialisation ensures that the Spark interpreter of the AEGIS platform is started and also creates the basic UI of the container, which is a simple five-tab window: 
 * An input file selection tab
