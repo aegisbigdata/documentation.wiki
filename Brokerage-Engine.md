@@ -145,10 +145,11 @@ Along with the network, a REST API server is installed, allowing to interact wit
     ```
 
 
-## User Management in the Brokerage Engine
+### User Management in the Brokerage Engine
 
 1. Create new user - Creates a user with user id (uid in the code snippet below) john.doe@example.com , having an initial balance of 1000 tokens:
-curl -XPOST https://localhost:3000/api/User -H 'Accept: application/json' -d '{ "$class": "eu.aegis.User", "uid": "john.doe@example.com", "balance": "1000.0" }'
+
+`curl -XPOST https://localhost:3000/api/User -H 'Accept: application/json' -d '{ "$class": "eu.aegis.User", "uid": "john.doe@example.com", "balance": "1000.0" }'`
 
 •	Get all users
 curl -XGET https://localhost:3000/api/User
