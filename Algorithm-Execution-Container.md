@@ -1,5 +1,34 @@
 # Deployment
 
+The Algorithm Execution Container is implemented with Python 3.6 as a Jupyter notebook. Here, we describe how the tool can be utilized from the AEGIS platform.
+
+## STEP 1 - Install the notebook
+
+If the Algorithm Execution Container notebook does not already exist in a specific project, one should first [download](https://github.com/aegisbigdata/AlgorithmContainer) it in its JSON description. 
+
+Once downloaded, one should import the .PYJSON file to an empty Jupyter notebook (by selecting the "Import Note" option). 
+
+![](https://github.com/aegisbigdata/documentation/blob/master/tutorials/algorithm-execution-container-screenshots/Fig.1.png)
+
+Once this is done, a new "AEGIS" notebook is created in your project's folder.
+
+## STEP 2 - Open and initialize the notebook
+Open the downloaded 'AEC notebook'. Select and run the first paragraph of the notebook. An initialisation button (labelled 'Initialise') should appear as an output of the paragraph's execution.
+Press the initialisation button and wait for the following paragraphs to run. You can monitor the kernel state shown in the upper right part of the notebook to know when the execution is finished.
+Once all paragraphs have finished running, you should see the main AEC UI, which includes four tabs.
+
+
+# API
+No API is available, since the Algorithm Execution Container is a Zeppelin notebook.
+
+
+
+
+
+***
+Deprecated Zeppelin version
+# Deployment
+
 The Algorithm Execution Container is implemented with python as a Zeppelin notebook. Here, we describe how the tool can be utilized from the AEGIS platform.
 
 ## STEP 1 - Install the notebook
