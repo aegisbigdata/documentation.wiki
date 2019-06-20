@@ -4,7 +4,7 @@ The Algorithm Execution Container is implemented with Python 3.6 as a Jupyter no
 
 ## STEP 1 - Install the notebook
 
-If the Algorithm Execution Container notebook does not already exist in a specific project, one should first [download](https://github.com/aegisbigdata/AlgorithmContainer) it in its JSON description. 
+If the Algorithm Execution Container notebook does not already exist in a specific project (note that in the final AEGIS version this is by default loaded in every new project), one should first [download](https://github.com/aegisbigdata/AlgorithmContainer) it in its JSON description. 
 
 Once downloaded, one should import the .PYJSON file to an empty Jupyter notebook (by selecting the "Import Note" option). 
 
