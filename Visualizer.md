@@ -7,7 +7,11 @@ The latest version of Visualizer is available by default in every newly created 
 ![Upload Notebook](https://github.com/aegisbigdata/documentation/blob/master/tutorials/visualizer_screenshots/9.PNG)
 
 ## STEP 2 - Open the notebook
-The notebook can be opened by selecting the **AEGIS Tools** section and then click on the **Visualizer** tile. Once it has been loaded, you will see the following:
+The notebook can be opened by selecting the **AEGIS Tools** section and then click on the **Visualizer** tile. 
+
+![Visualizer Startup](https://github.com/aegisbigdata/documentation/blob/master/tutorials/visualizer_screenshots/10.png)
+
+Once it has been loaded, you will see the following:
 
 ![Visualizer Initial State](https://github.com/aegisbigdata/documentation/blob/master/tutorials/visualizer_screenshots/1.PNG)
 
