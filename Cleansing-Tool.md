@@ -58,7 +58,7 @@ Once the process completes, a new cleaned file will be returned.
 
 ## Step 6 (Check Logs)
 
-The cleansing tool offers a future where you can check all the actions in detail that took place during the cleaning process. Actions are stored as log files.
+The cleansing tool offers a feature where you can check all the actions in detail that took place during the cleaning process. Actions are stored as log files.
 
 ![Logs](https://github.com/aegisbigdata/documentation/blob/master/tutorials/cleansing_tool_screenshots/9_Logs.PNG)
 
