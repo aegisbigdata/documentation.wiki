@@ -7,11 +7,24 @@ The latest version of Visualizer is available by default in every newly created 
 ![Upload Notebook](https://github.com/aegisbigdata/documentation/blob/master/tutorials/visualizer_screenshots/9.PNG)
 
 ## STEP 2 - Open the notebook
+There are 3 different ways through which you can open the Visualizer
+
+#### a. Via the AEGIS Tools page
 The notebook can be opened by selecting the **AEGIS Tools** section and then click on the **Visualizer** tile. 
 
 ![Visualizer Startup](https://github.com/aegisbigdata/documentation/blob/master/tutorials/visualizer_screenshots/10.png)
 
-Once it has been loaded, you will see the following:
+#### b. Via the Jupyter notebook file context menu
+Visit the **Datasets** page and then open "Jupyter" dataset which is available by default in all projects. The user should browse for the Visualizer notebook, right click on it and then select the "Open Jupyter Notebook" context menu option.
+
+![Visualizer Startup](https://github.com/aegisbigdata/documentation/blob/master/tutorials/visualizer_screenshots/14.png)
+
+#### c. Via a CSV file directly.
+This approach makes again use of the context menu, but in a completely different way. Again, the user should navigate to the **Datasets** Page and then open a dataset of her choice. Then, by right-clicking on a specific CSV file, she is given the ability to open that file directly into the Visualizer, as it can be seen in the screenshot above.
+
+![Visualizer Startup](https://github.com/aegisbigdata/documentation/blob/master/tutorials/visualizer_screenshots/15.png)
+
+Once the notebook has been loaded, the user sees the following:
 
 ![Visualizer Initial State](https://github.com/aegisbigdata/documentation/blob/master/tutorials/visualizer_screenshots/1.PNG)
 
@@ -21,13 +34,15 @@ This is the initial state. All code cells are hidden by using the [hide code plu
 In order to initialize the notebook, make sure the first cell is selected by clicking on it and either click on the "Run" button from the top Jupyter menu, or press `ctrl + enter`.
 
 ## STEP 4 - Working with the visualizer
-Now that everything is set, the first widget that appears is something like a file picker, where a user can navigate between the files stored in the current project and open a desired one. Note that currently only CSV files are supported.
+Now that everything is set, the first widget that appears is something like a file picker, where a user can navigate between the files stored in the current project and open a desired one. Note that only CSV files are supported. If you have opened the visualizer with the third option as described earlier, this field will be pre-filled.
 
 ![File Picker](https://github.com/aegisbigdata/documentation/blob/master/tutorials/visualizer_screenshots/2.PNG)
 
 Once a file is open, a small preview in tabular format will be shown
 
-![File Preview](https://github.com/aegisbigdata/documentation/blob/master/tutorials/visualizer_screenshots/3.PNG)
+![File Preview](https://github.com/aegisbigdata/documentation/blob/master/tutorials/visualizer_screenshots/13.PNG)
+
+Depending on whether or not the selected file has been associated with extended metadata, a small section with a few recommended chart types will be displayed.
 
 Afterwards, a list with the available visualization types will be displayed. Pick a desired type and click on the **Apply** button.
 
@@ -42,6 +57,8 @@ Pay attention to the parameter called **Position**. This actually refers to the 
 A sample chart that appears after filling the necessary options can be seen below.
 
 ![Sample Scatter Plot](https://github.com/aegisbigdata/documentation/blob/master/tutorials/visualizer_screenshots/7.PNG)
+
+At the bottom of every chart, the user is presented with a choice to save the displayed chart. The only thing that needs to be done is to provide a desired name and the press on the "Save Chart as HTML" button. This will store the chart as a dynamic HTML file inside HopsFS.
 
 ## STEP 5 - Cleaning up
 
