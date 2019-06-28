@@ -5,7 +5,7 @@ Query Builder is implemented with Python, Html and JavaScript as a Jupyter noteb
 
 ## STEP 1 - Installation
 
-Query Builder is pre-installed and available in every newly created project. In case the Query Builder Jupyter notebook does not already exist in a specific project or is outdated, the user should first [download](https://www.github.com/aegisbigdata/query-builder) it. Then, upload the QueryBuilder_v1.ipynb file into Jupyter from the corresponding menu, as seen in figure below.
+Query Builder is, by default, pre-installed and available in every newly created project. In case, however, that the Query Builder Jupyter notebook cannot be found in a specific project or the project is outdated, the user can [download](https://www.github.com/aegisbigdata/query-builder) it and then, upload the QueryBuilder_v1.ipynb file into Jupyter from the corresponding menu, as seen in figure below.
 
 ![Upload Notebook](https://github.com/aegisbigdata/documentation/blob/master/tutorials/query-builder-screenshots/01.PNG)
 
@@ -25,7 +25,7 @@ Visit the **Datasets** page and then open "Jupyter" dataset which is available i
 ![QB Startup](https://github.com/aegisbigdata/documentation/blob/master/tutorials/query-builder-screenshots/03.png)
 
 #### c. Via a CSV file context menu
-This approach makes again use of the context menu. Navigate to the **Datasets** Page and then open a dataset. Then, by right-clicking on a any CSV file, user is given the ability to open that file directly into the Query Builder, as it can be seen in the screenshot above.
+This approach makes again use of the context menu. Navigate to the **Datasets** Page and then open a dataset. Then, by right-clicking on any CSV file, the user is given the ability to open that file directly into the Query Builder, as it can be seen in the screenshot above.
 
 ![QB Startup](https://github.com/aegisbigdata/documentation/blob/master/tutorials/query-builder-screenshots/04.png)
 
@@ -67,7 +67,7 @@ User can see a list of all "Available Datasets" in the current project. The list
 
 Once the user selected a file and presses the "Open file" button, the file is loaded (as a PySpark Dataframe) and becomes available for further processing/querying.
 
-Dataframes are essentially data tables. At each moment, Query Builder has two dataframes: the **temporary dataframe (TempDF)** which holds the result of the last performed action, i.e. the contents of a file or the result of applying a filter/query on the previous contents of TempDF and the **master dataframe (MasterDF)** which is explicitly updated by pressing a button that moves the TempDF contents to the MasterDF.
+Dataframes are essentially data tables. At any moment, Query Builder has two dataframes: the **temporary dataframe (TempDF)** which holds the result of the last performed action, i.e. the contents of a file or the result of applying a filter/query on the previous contents of TempDF and the **master dataframe (MasterDF)** which is explicitly updated by pressing a button that moves the TempDF contents to the MasterDF.
 
 
 ### Manipulating the temporary dataframe (TempDF)
@@ -78,7 +78,7 @@ When a file is loaded, a form appears with several options for simple data filte
 
 ![Filters form](https://github.com/aegisbigdata/documentation/blob/master/tutorials/query-builder-screenshots/12.png)
 
-Each selected action will open a new form with the necessary parameters. Once the user fills the required information and presses OK a new filter will be added in the queue to be applied when the user wants. As an example, if the user chooses the "Rename Column" filter he/she will need to select which column to rename and which should be the new name.
+Each selected action will open a new form with the necessary parameters. Once the user fills the required information and presses OK a new filter will be added in the queue to be applied when the user wants. As an example, if the user chooses the "Rename Column" filter he/she will then need to select which column to rename and which should be the new name.
 
 ![Rename column](https://github.com/aegisbigdata/documentation/blob/master/tutorials/query-builder-screenshots/13.png)
 
@@ -86,15 +86,15 @@ Once the user presses "OK", the filter will be added in the queue, under the "Se
 
 ![Rename Col Filter](https://github.com/aegisbigdata/documentation/blob/master/tutorials/query-builder-screenshots/14.png)
 
-The user may add more than one such filters before executing them. They will be added in the same list:
+The user may add more than one filter before executing them. They will be added in the same list:
 
 ![Filter List](https://github.com/aegisbigdata/documentation/blob/master/tutorials/query-builder-screenshots/15.png)
 
-When the user wants to apply them, he/she should click on the "Apply Filters" button. When the execution is finished, all successfully applied filters will have changed colour:
+When the user decides to apply them, he/she should click on the "Apply Filters" button. When the execution is finished, all successfully applied filters will change color:
 
 ![Executed Filters](https://github.com/aegisbigdata/documentation/blob/master/tutorials/query-builder-screenshots/16.png)
 
-The user may continue adding new filters after that point. The list will show both which filters have been already applied and which are pending:
+The user may continue adding new filters after that point. The list will show which filters have been already applied and which are pending:
 
 ![All filters](https://github.com/aegisbigdata/documentation/blob/master/tutorials/query-builder-screenshots/17.png)
 
