@@ -109,6 +109,15 @@ A "Refresh Master" button is also available to preview the contents of the maste
 
 ![Temp and Master Preview](https://github.com/aegisbigdata/documentation/blob/master/tutorials/query-builder-screenshots/19.png)
 
+### Export dataframe
+
+The user can use the "Update Query Output" button which will reveal a ready to copy and use python snippet which corresponds to the processes that have been applied on the tempDF.
+
+![Query Output](https://github.com/aegisbigdata/documentation/blob/master/tutorials/query-builder-screenshots/20.png)
+
+By clicking the "Save master to CSV" button, the Save configuration form will appear where the user can select where to store the masterDF's data.
+
+![Save to CSV](https://github.com/aegisbigdata/documentation/blob/master/tutorials/query-builder-screenshots/21.png)
 
 ## STEP 5 - Cleaning up
 
