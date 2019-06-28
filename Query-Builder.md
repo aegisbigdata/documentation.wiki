@@ -1,11 +1,11 @@
 # Deployment and Usage
 
-Query Builder is implemented with Python, Html and JavaScript as a Jupyter notebook. Here, we describe how the tool can be utilized from the AEGIS platform.
+Query Builder is implemented with Python, Html and JavaScript as a Jupyter notebook. This section describes how the tool can be utilized from the AEGIS platform.
 
 
 ## STEP 1 - Installation
 
-Query Builder is pre-installed and available in every newly created project. In case the Query Builder Jupyter notebook does not already exist in a specific project or is outdated, user should first [download](https://www.github.com/aegisbigdata/query-builder) it. Then, upload the QueryBuilder_v1.ipynb file into Jupyter from the corresponding menu, as seen in figure below.
+Query Builder is pre-installed and available in every newly created project. In case the Query Builder Jupyter notebook does not already exist in a specific project or is outdated, the user should first [download](https://www.github.com/aegisbigdata/query-builder) it. Then, upload the QueryBuilder_v1.ipynb file into Jupyter from the corresponding menu, as seen in figure below.
 
 ![Upload Notebook](https://github.com/aegisbigdata/documentation/blob/master/tutorials/query-builder-screenshots/01.PNG)
 
@@ -15,7 +15,7 @@ Query Builder is pre-installed and available in every newly created project. In 
 Once the notebook is present, there are three ways to access it.
 
 #### a. Via the AEGIS Jupyter Tools page
-The notebook can be opened from the **AEGIS Jupyter Tools** page and clicking on the **Query Builder** tile. 
+The notebook can be opened from the **AEGIS Jupyter Tools** page by clicking on the **Query Builder** tile. 
 
 ![QB Startup](https://github.com/aegisbigdata/documentation/blob/master/tutorials/query-builder-screenshots/02.png)
 
@@ -33,12 +33,12 @@ Once the notebook has been loaded, the user sees the following:
 
 ![QB Initial State](https://github.com/aegisbigdata/documentation/blob/master/tutorials/query-builder-screenshots/05.png)
 
-This is the initial state. All code cells are hidden using the [hide code plugin](https://github.com/kirbs-/hide_code) and all output has been cleared. If you are not interested in reviewing or altering the code (it is not required in the standard workflow) you may proceed with hiding the cell toolbars.
+This is the initial state. All code cells are hidden using the [hide code plugin](https://github.com/kirbs-/hide_code) and all output has been cleared. If the user is not interested in reviewing or altering the code (it is not required in the standard workflow) he/she may proceed with hiding the cell toolbars.
 In order to do that, select "View" from the menu, then "Cell Toolbar" and click on the "None" option, as shown below.
 
 ![Hide Toolbar](https://github.com/aegisbigdata/documentation/blob/master/tutorials/query-builder-screenshots/06.png) 
 
-You should now see the following screen:
+The user should now see the following screen:
 
 ![QB Initial State No Toolbar](https://github.com/aegisbigdata/documentation/blob/master/tutorials/query-builder-screenshots/07.png)
 
@@ -46,7 +46,7 @@ You should now see the following screen:
 ## STEP 3 - Initialize the notebook
 
 In order to initialize the notebook user must run the first cell. Make sure that the first cell is selected and either click on the "Run" button from the top Jupyter menu, or press `Ctrl + Enter`.
-You should see a button appearing as shown below.
+User should see a button appearing as shown below.
 
 ![Initialise Notebook](https://github.com/aegisbigdata/documentation/blob/master/tutorials/query-builder-screenshots/08.png)
 
@@ -112,8 +112,7 @@ A "Refresh Master" button is also available to preview the contents of the maste
 
 ## STEP 5 - Cleaning up
 
-You may load, process and combine data following the previous steps in any order, until you are satisfied with the end-result. At any time, you may press the "Initialise QB" button to clear the screen and start over.
-When you have completed your work with the Query Builder, you may either directly exit the Notebook or clear all the output first so that you can have a fresh start without any leftovers the next time. This can be achieved from Jupyter's top menu. Choose **Cell -> All Output -> Clear**.
+The user may load, process and combine data following the previous steps in any order, until he/she is satisfied with the end-result. At any time, the user may press the "Initialise QB" button to clear the screen and start over. When the user has completed his/her work with the Query Builder, he/she may either directly exit the Notebook or clear all the output first so that he/she can have a fresh start without any leftovers the next time. This can be achieved from Jupyter's top menu. Choose **Cell -> All Output -> Clear**.
 
 
 
