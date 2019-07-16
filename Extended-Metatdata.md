@@ -1,7 +1,12 @@
 # Introduction
 
 
-![](https://raw.githubusercontent.com/aegisbigdata/documentation/master/tutorials/harvester/main.png)
+![](https://raw.githubusercontent.com/aegisbigdata/documentation/master/tutorials/metadata/project-metadata.png)
+
+![](https://raw.githubusercontent.com/aegisbigdata/documentation/master/tutorials/metadata/project-jsonld.png)
+![](https://raw.githubusercontent.com/aegisbigdata/documentation/master/tutorials/metadata/project-jsonld.png)
+![](https://raw.githubusercontent.com/aegisbigdata/documentation/master/tutorials/metadata/project-jsonld.png)
+![](https://raw.githubusercontent.com/aegisbigdata/documentation/master/tutorials/metadata/project-jsonld.png)
 
 * The AEGIS Linked Data Store is composed out of two main components
   * Fuseki Triplestore for stroing the metadata as RDF
