@@ -34,4 +34,32 @@
   * SPARQL Query: http://aegis-store.fokus.fraunhofer.de/ds/query 
   * SPARQL Update: http://aegis-store.fokus.fraunhofer.de/ds/update 
 
+# Data Annotator
+* The Data Annotator is available from the AEGIS platform frontend
+* It allows the creation of expressive metadata for projects, data sets and files
+* The metadata is stored in the AEGIS Linked Data Store
+
+## Access
+* The Data Annotator can be accessed via the context menu by clicking on "Add extended metadata"
+
+![](https://raw.githubusercontent.com/aegisbigdata/documentation/master/tutorials/annotator-screenshots/annotator1.png)
+![](https://raw.githubusercontent.com/aegisbigdata/documentation/master/tutorials/annotator-screenshots/annotator3.png)
+
+## Creating
+* Depending on the content type a fitting metadata form is presented. 
+* Form for a data set:
+
+![](https://raw.githubusercontent.com/aegisbigdata/documentation/master/tutorials/annotator-screenshots/annotator2.png)
+* Form for tabular file:
+
+![](https://raw.githubusercontent.com/aegisbigdata/documentation/master/tutorials/annotator-screenshots/annotator4.png)
+ 
+## Editing
+
+* Not available yet
+
+
+# Data Harvester
+* Coming soon....
+
 
