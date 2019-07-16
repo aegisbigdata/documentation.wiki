@@ -1,6 +1,11 @@
 # Introduction
 
-The AEGIS platform allows the creation of extended metadata in the form of Linked Data for each of the entities project, dataset and file. The metadata can be used for rich semantic queries and within the AEGIS tools. 
+The AEGIS platform allows the creation of extended metadata in the form of Linked Data for each of the entities project, dataset and file. The metadata can be used for rich semantic queries and within the AEGIS tools. The metadata is stored in a triplestore and can be accessed via SPARQL or a RESTful API.
+
+- SPARQL: https://platform.aegis-bigdata.eu/hopsworks-api/virtuoso/sparql
+- RESTful API: https://platform.aegis-bigdata.eu/hopsworks-api/aegis-metadata/
+
+## Metadata for Projects
 
 
 ![](https://raw.githubusercontent.com/aegisbigdata/documentation/master/tutorials/metadata/project-metadata.png)
