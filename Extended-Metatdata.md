@@ -10,6 +10,7 @@
 ![](https://raw.githubusercontent.com/aegisbigdata/documentation/master/tutorials/metadata/file-rc.png)
 ![](https://raw.githubusercontent.com/aegisbigdata/documentation/master/tutorials/metadata/file-linda.png)
 ![](https://raw.githubusercontent.com/aegisbigdata/documentation/master/tutorials/metadata/file-metadata.png)
+![](https://raw.githubusercontent.com/aegisbigdata/documentation/master/tutorials/metadata/file-turtle.png)
 ![](https://raw.githubusercontent.com/aegisbigdata/documentation/master/tutorials/metadata/metadata-search.png)
 ![](https://raw.githubusercontent.com/aegisbigdata/documentation/master/tutorials/metadata/sparql.png)
 ![](https://raw.githubusercontent.com/aegisbigdata/documentation/master/tutorials/metadata/sparql-result.png)
