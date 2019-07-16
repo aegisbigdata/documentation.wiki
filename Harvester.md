@@ -1,3 +1,11 @@
+# Introduction
+
+The Harvester is small tool for uploading and processing data to the AEGIS platform from various sources. You find it here: https://platform.aegis-bigdata.eu/hopsworks-api/harvester
+
+
+
+
+
 # Data Annotator
 * The Data Annotator is available from the AEGIS platform frontend
 * It allows the creation of expressive metadata for projects, data sets and files
