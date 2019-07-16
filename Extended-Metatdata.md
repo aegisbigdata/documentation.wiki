@@ -7,12 +7,29 @@ The AEGIS platform allows the creation of extended metadata in the form of Linke
 
 ## Metadata for Projects
 
+- Metadata for a project can be added by clicking on "Extended Metadata" in the main menu of the project:
 
 ![](https://raw.githubusercontent.com/aegisbigdata/documentation/master/tutorials/metadata/project-metadata.png)
+
+- After saving a shortcut to the metadata as JSON-LD is available by clicking on the RDF icon: 
+
 ![](https://raw.githubusercontent.com/aegisbigdata/documentation/master/tutorials/metadata/project-jsonld.png)
+
+## Metadata for Datasets
+
+- Metadata for a dataset can be added by right-clicking on dataset and selecting "Extended Metadata":
+
 ![](https://raw.githubusercontent.com/aegisbigdata/documentation/master/tutorials/metadata/dataset-rc.png)
+
+- Multiple properties for describing the data are available: 
+
 ![](https://raw.githubusercontent.com/aegisbigdata/documentation/master/tutorials/metadata/dataset-metadata.png)
+
+- After saving the metadata can be accessed by a single-click on dataset:
+
 ![](https://raw.githubusercontent.com/aegisbigdata/documentation/master/tutorials/metadata/dataset-metadata-view.png)
+
+- Title and description of the metadata are getting automatically machine-translated. 
 ![](https://raw.githubusercontent.com/aegisbigdata/documentation/master/tutorials/metadata/dataset-metadata-trans.png)
 ![](https://raw.githubusercontent.com/aegisbigdata/documentation/master/tutorials/metadata/file-rc.png)
 ![](https://raw.githubusercontent.com/aegisbigdata/documentation/master/tutorials/metadata/file-linda.png)
