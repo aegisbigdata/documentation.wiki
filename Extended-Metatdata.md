@@ -1,5 +1,8 @@
 # Introduction
 
+
+![](https://raw.githubusercontent.com/aegisbigdata/documentation/master/tutorials/harvester/main.png)
+
 * The AEGIS Linked Data Store is composed out of two main components
   * Fuseki Triplestore for stroing the metadata as RDF
   * Metadata Service for conveniently manageing the metadata
