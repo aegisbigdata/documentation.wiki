@@ -1,5 +1,7 @@
 # Introduction
 
+The AEGIS platform allows the creation of extended metadata in the form of Linked Data for each of the entities project, dataset and file. The metadata can be used for rich semantic queries and within the AEGIS tools. 
+
 
 ![](https://raw.githubusercontent.com/aegisbigdata/documentation/master/tutorials/metadata/project-metadata.png)
 ![](https://raw.githubusercontent.com/aegisbigdata/documentation/master/tutorials/metadata/project-jsonld.png)
